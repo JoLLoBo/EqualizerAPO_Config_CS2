@@ -1,0 +1,23 @@
+Device: Speakers PRO {3024607d-2f4e-4c64-9c50-61fac6c5e03b}
+# CS2 Flashbang Advanced Reduction
+Channel: L
+
+# Pre-amp to prevent clipping
+Preamp: -0.3 dB
+
+# Multi-band compression to target specific frequencies
+Copy: L+R=L R+L=R
+Channel: L
+DynamicEqualizer: 2500Hz 5000Hz 12dB 6dB 100ms 200ms 1
+Channel: R
+DynamicEqualizer: 2500Hz 5000Hz 12dB 6dB 100ms 200ms 1
+Channel: L R
+
+# Specific frequency notches for ringing
+Filter: ON PK Fc 2803 Hz Gain -4.1 dB Q 3
+Filter: ON PK Fc 3500 Hz Gain -9.2 dB Q 2
+Filter: ON PK Fc 4200 Hz Gain -9.9 dB Q 2
+Filter: ON PK Fc 5500 Hz Gain -4.6 dB Q 1.5
+
+# High frequency roll-off
+Filter 5: ON HS Fc 6000 Hz Gain -6 dB

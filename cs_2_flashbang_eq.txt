@@ -1,0 +1,9 @@
+Preamp: -4.6 dB
+
+Filter: ON PK Fc 3000 Hz Gain 19.2 dB Q 1.5
+Filter: ON PK Fc 6600 Hz Gain 20 dB Q 1.5
+
+Limiter: ON
+Threshold: -10 dB
+Release: 50 ms
+Lookahead: 5 ms

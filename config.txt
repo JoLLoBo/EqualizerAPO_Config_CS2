@@ -1,0 +1,25 @@
+// ==================== PLAYBACK DEVICE: Speakers - PRO (Headphones) ====================
+// This section applies ONLY to your headphones for game audio.
+Device: Speakers PRO {3024607d-2f4e-4c64-9c50-61fac6c5e03b}
+
+# CS2 Flashbang Ringing Elimination
+# This config aggressively targets flashbang frequencies
+Preamp: -6 dB
+
+# Aggressive high-frequency cut to eliminate flashbang ringing
+Filter: ON HPQ Fc 100 Hz Gain 0 dB
+Filter: ON LPF Fc 4000 Hz
+
+# Notch filters targeting common flashbang frequencies
+Filter: ON PK Fc 2000 Hz Gain -30 dB Q 10
+Filter: ON PK Fc 3000 Hz Gain -30 dB Q 10
+Filter: ON PK Fc 4000 Hz Gain -30 dB Q 10
+Filter: ON PK Fc 2500 Hz Gain -25 dB Q 8
+Filter: ON PK Fc 3500 Hz Gain -25 dB Q 8
+
+# Broad high-frequency suppression
+Filter: ON HSC Fc 2000 Hz Gain -24 dB
+Filter: ON HSC Fc 3000 Hz Gain -30 dB
+
+# Emergency ultra-aggressive filter (toggle if needed)
+# Filter: ON LPF Fc 2000 Hz
